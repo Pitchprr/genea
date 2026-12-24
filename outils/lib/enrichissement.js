@@ -42,17 +42,17 @@ function meilleureDate(analyses, types, annee) {
  */
 function recenser(familles, anneeRef) {
   const parCle = {}, lieux = new Set();
-  const noterLieux = evs => evs.forEach(e => { if (e && e.lieu) lieux.add(e.lieu); });
   familles.forEach(racine => parcourir(racine, n => {
     const cle = N.clePersonne(n.n, n.b, n.x);
     const a = N.analyserNotice(n.d || '');
+    const p = parCle[cle] = parCle[cle] || { cle, nomComplet: n.n, b: n.b || '', x: n.x || '',
+      lieux: new Set(), sexe: '', analyses: [], notices: [], copies: 0 };
+    const noterLieux = evs => evs.forEach(e => { if (e && e.lieu) { lieux.add(e.lieu); p.lieux.add(e.lieu); } });
     noterLieux(a.ev);
     (n.u || []).forEach(u => {
       noterLieux([N.analyserUnion(u.p)]);
       noterLieux(N.analyserNotice(u.d || '').ev);
     });
-    const p = parCle[cle] = parCle[cle] || { cle, nomComplet: n.n, b: n.b || '', x: n.x || '',
-      famille: racine.n, sexe: '', analyses: [], notices: [], copies: 0 };
     if (!p.sexe) p.sexe = /(^|[\s(,])née[\s,)]/i.test((n.d || '') + ' ') ? 'F' : /(^|[\s(,])né[\s,)]/i.test((n.d || '') + ' ') ? 'M' : (n.s || '');
     p.copies++; p.analyses.push(a); p.notices.push(n.d || '');
   }));
@@ -74,6 +74,22 @@ function recenser(familles, anneeRef) {
     return p;
   });
   return { personnes, lieux };
+}
+
+/*
+ * Clés des personnes d'une branche familiale : toute personne portant ce nom de famille, où
+ * qu'elle figure dans l'arbre, et sa descendance ; ou la descendance entière dont le fondateur
+ * porte ce nom complet. Les mots doivent concorder en entier (« Hugo » ne prend pas « Hugon »).
+ */
+function branche(familles, nom) {
+  const cherches = N.mots(nom).split(' ').filter(Boolean), cles = new Set();
+  if (!cherches.length) return cles;
+  const concorde = t => { const m = N.mots(t).split(' '); return cherches.every(w => m.indexOf(w) > -1); };
+  familles.forEach(racine => parcourir(racine, n => {
+    if (concorde(N.decomposerNom(n.n).nom) || (n === racine && concorde(n.n)))
+      parcourir(n, d => cles.add(N.clePersonne(d.n, d.b, d.x)));
+  }));
+  return cles;
 }
 
 /* range une trouvaille dans le magasin */
@@ -123,4 +139,4 @@ function bilan(magasin) {
   return b;
 }
 
-module.exports = { VERSION, magasinVide, magasinDe, recenser, ranger, retirer, elaguer, bilan };
+module.exports = { VERSION, magasinVide, magasinDe, recenser, branche, ranger, retirer, elaguer, bilan };

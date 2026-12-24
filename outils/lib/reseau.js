@@ -10,7 +10,8 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 
-const AGENT = 'genea-archives-familiales/1.0 (outil genealogique personnel, usage non commercial)';
+/* identifiant volontairement neutre : ni nom de famille, ni nom du projet */
+const AGENT = 'outil-genealogie-local/1.0';
 const attendre = ms => new Promise(r => setTimeout(r, ms));
 
 class Reseau {

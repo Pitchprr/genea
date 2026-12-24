@@ -93,3 +93,12 @@ test('nom de commune tiré d’un lieu', () => {
   assert.equal(geo.nomCommune('église Saint-Pierre de Saumur'), 'Saumur');
   assert.equal(geo.nomCommune('Versailles'), 'Versailles');
 });
+
+test('branche familiale : porteurs du nom et leur descendance, mots entiers', () => {
+  const arbre = [{ n: 'Anne Durand', b: '1850', u: [{ s: 'Jean Martin', c: [
+    { n: 'Luc Martin', b: '1880', c: [{ n: 'Eve Petit', b: '1910' }] },
+    { n: 'Paul Martinet', b: '1882' }] }] }, { n: 'Marc Martin', b: '1700' }];
+  assert.deepEqual([...E.branche(arbre, 'martin')], ['luc martin|1880|', 'eve petit|1910|', 'marc martin|1700|']);
+  assert.equal(E.branche(arbre, 'Anne Durand').size, 4);
+  assert.equal(E.branche(arbre, 'Inconnu').size, 0);
+});
