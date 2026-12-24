@@ -1,0 +1,96 @@
+{
+ "familles": [
+  {
+   "n": "Joseph Léopold Sigisbert Hugo", "b": "1773", "x": "1828", "s": "M",
+   "d": "né le 15 novembre 1773, Nancy (Meurthe-et-Moselle), décédé le 29 janvier 1828, Paris (à l'âge de 54 ans), général d'Empire, comte Hugo de Cogolludo y Sigüenza",
+   "u": [
+    {
+     "p": "Marié le 15 novembre 1797, Paris", "s": "Sophie Trébuchet",
+     "d": "née le 19 juin 1772, Nantes (Loire-Atlantique), décédée le 27 juin 1821, Paris (à l'âge de 49 ans)",
+     "a": "fille de Jean-François Trébuchet et Renée Louise Le Normand",
+     "c": [
+      { "n": "Abel Joseph Hugo", "b": "1798", "x": "1855", "s": "M",
+        "d": "né le 15 novembre 1798, Paris, décédé le 7 février 1855, Paris (à l'âge de 56 ans), essayiste" },
+      { "n": "Eugène Hugo", "b": "1800", "x": "1837", "s": "M",
+        "d": "né le 16 septembre 1800, Nancy (Meurthe-et-Moselle), décédé le 20 février 1837, Saint-Maurice (Val-de-Marne), sans alliance" },
+      {
+       "n": "Victor Marie Hugo", "b": "1802", "x": "1885", "s": "M",
+       "d": "né le 26 février 1802, Besançon (Doubs), décédé le 22 mai 1885, Paris (à l'âge de 83 ans), inhumé le 1er juin 1885, Panthéon de Paris, écrivain, pair de France, sénateur de la Seine, membre de l'Académie française",
+       "u": [
+        {
+         "p": "Marié le 12 octobre 1822, Paris", "s": "Adèle Foucher",
+         "d": "née le 27 septembre 1803, Paris, décédée le 27 août 1868, Bruxelles (Belgique) (à l'âge de 64 ans)",
+         "a": "fille de Pierre Foucher et Anne-Victoire Asseline",
+         "c": [
+          { "n": "Léopoldine Hugo", "b": "1824", "x": "1843", "s": "F",
+            "d": "née le 28 août 1824, Paris, décédée le 4 septembre 1843, Villequier (Seine-Maritime) (à l'âge de 19 ans)",
+            "u": [ { "p": "Mariée le 15 février 1843, Paris", "s": "Charles Vacquerie", "d": "né en 1817, décédé le 4 septembre 1843, Villequier (Seine-Maritime)" } ] },
+          {
+           "n": "Charles Hugo", "b": "1826", "x": "1871", "s": "M",
+           "d": "né le 4 novembre 1826, Paris, décédé le 13 mars 1871, Bordeaux (Gironde) (à l'âge de 44 ans), journaliste",
+           "u": [
+            {
+             "p": "Marié le 17 octobre 1865, Bruxelles (Belgique)", "s": "Alice Lehaene",
+             "d": "née en 1847, décédée en 1928",
+             "c": [
+              {
+               "n": "Georges Victor-Hugo", "b": "1868", "x": "1925", "s": "M",
+               "d": "né le 16 août 1868, Bruxelles (Belgique), décédé le 5 février 1925, Paris (à l'âge de 56 ans), peintre",
+               "u": [
+                { "p": "Marié en 1894, Paris", "s": "Pauline Ménard-Dorian", "d": "née en 1870, décédée en 1941",
+                  "c": [
+                   { "n": "Jean Hugo", "b": "1894", "x": "1984", "s": "M",
+                     "d": "né le 19 novembre 1894, Paris, décédé le 21 juin 1984, Lunel (Hérault) (à l'âge de 89 ans), peintre, décorateur de théâtre" }
+                  ] }
+               ]
+              },
+              { "n": "Jeanne Hugo", "b": "1869", "x": "1941", "s": "F",
+                "d": "née le 29 septembre 1869, Bruxelles (Belgique), décédée le 30 novembre 1941, Paris (à l'âge de 72 ans)" }
+             ]
+            }
+           ]
+          },
+          { "n": "François-Victor Hugo", "b": "1828", "x": "1873", "s": "M",
+            "d": "né le 28 octobre 1828, Paris, décédé le 26 décembre 1873, Paris (à l'âge de 45 ans), traducteur, sans alliance" },
+          { "n": "Adèle Hugo", "b": "1830", "x": "1915", "s": "F",
+            "d": "née le 28 juillet 1830, Paris, décédée le 21 avril 1915, Suresnes (Hauts-de-Seine) (à l'âge de 84 ans), sans alliance" }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Léon Pompidou", "b": "1887", "x": "1969", "s": "M",
+   "d": "né le 1er août 1887, Saint-Julien-Puy-Lavèze (Puy-de-Dôme), décédé le 17 février 1969, Paris (à l'âge de 81 ans), professeur d'espagnol",
+   "u": [
+    {
+     "p": "Marié en 1909", "s": "Marie-Louise Chavagnac", "d": "née en 1886, décédée en 1945, institutrice",
+     "c": [
+      {
+       "n": "Georges Jean Raymond Pompidou", "b": "1911", "x": "1974", "s": "M",
+       "d": "né le 5 juillet 1911, Montboudif (Cantal), décédé le 2 avril 1974, Paris (à l'âge de 62 ans), normalien, agrégé de lettres, président de la République",
+       "u": [ { "p": "Marié le 29 octobre 1935, Paris", "s": "Claude Cahour", "d": "née le 13 novembre 1912, Château-Gontier (Mayenne), décédée le 3 juillet 2007, Paris (à l'âge de 94 ans)" } ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": "Albert Exemple", "b": "1921", "x": "1999", "s": "M",
+   "d": "né le 3 mars 1921, Trifouilly-les-Essais, décédé le 9 septembre 1999, Trifouilly-les-Essais, menuisier",
+   "u": [
+    {
+     "p": "Marié le 4 juin 1950, Trifouilly-les-Essais", "s": "Berthe Fictive", "d": "née en 1925",
+     "c": [
+      { "n": "Paul Exemple", "b": "1955", "s": "M", "d": "né le 3 mai 1955, Lyon (Rhône), ingénieur",
+        "u": [ { "p": "Marié le 7 juillet 1984, Annecy (Haute-Savoie)", "s": "Claire Inventée", "d": "née en 1958",
+          "c": [ { "n": "Zoé Exemple", "b": "1990", "s": "F", "d": "née le 12 décembre 1990, Grenoble (Isère)" } ] } ] }
+     ]
+    }
+   ]
+  }
+ ]
+}
